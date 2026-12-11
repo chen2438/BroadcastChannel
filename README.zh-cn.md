@@ -13,7 +13,7 @@
 - **将 Telegram Channel 转为微博客**
 - **SEO 友好** `/sitemap.xml`
 - **浏览器端 0 JS**
-- **提供 RSS 和 RSS JSON** `/rss.xml` `/rss.json`
+- **提供 RSS、Atom 和 JSON Feed** `/rss.xml` `/atom.xml` `/rss.json`
 
 ## 🪧 演示
 
@@ -24,7 +24,7 @@
 - [APPDO 数字生活指南](https://mini.appdo.xyz/)
 - [85.60×53.98卡粉订阅/提醒](https://tg.docofcard.com/)
 - [ALL About RSS](https://blog.rss.tips/)
-- [PlayStation 新闻转发](https://playstationnews.pages.dev)
+- [PlayStation 新闻转发](https://playstation.hwaet.workers.dev)
 - [Yu's Life](https://daily.pseudoyu.com/)
 - [OKHK 分享](https://tg.okhk.net/)
 - [\_My. Tricks 🎩 Collection](https://channel.mykeyvans.com)
